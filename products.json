@@ -1,0 +1,452 @@
+[
+  {
+    "id": "item1",
+    "name": "Сувлаки Зелёная Линия",
+    "category": "meat",
+    "kcal100": 145,
+    "protein100": 28.5,
+    "url": "https://www.perekrestok.ru/cat/1320/p/file-suvlaki-kurinoj-grudki-zapecennoe-ekstra-zelenaa-linia-180g-4285416",
+    "packG": 180,
+    "verified": false
+  },
+  {
+    "id": "item2",
+    "name": "Тандури Зелёная Линия",
+    "category": "meat",
+    "kcal100": 140,
+    "protein100": 26.4,
+    "url": "https://www.perekrestok.ru/cat/1320/p/file-tanduri-kurinoj-grudki-zapecennoe-ekstra-zelenaa-linia-180g-4285417",
+    "packG": 180,
+    "verified": false
+  },
+  {
+    "id": "item3",
+    "name": "Филе куриной грудки Doеду су-вид",
+    "category": "meat",
+    "kcal100": 127,
+    "protein100": 22.8,
+    "url": "https://www.perekrestok.ru/product/file-kurinoy-grudki-doedu-su-vid-250g--4465966",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item4",
+    "name": "Филе куриной грудки Заповедные запечённое",
+    "category": "meat",
+    "kcal100": 160,
+    "protein100": 26.1,
+    "url": "https://www.perekrestok.ru/product/file-kurinoy-grudki-zapovednye-zapechyonnoe-160g--4486039",
+    "packG": 160,
+    "verified": false
+  },
+  {
+    "id": "item5",
+    "name": "Колбаса из индейки Зелёная Линия",
+    "category": "meat",
+    "kcal100": 110,
+    "protein100": 18,
+    "url": "https://www.perekrestok.ru/cat/133/p/kolbasa-vareno-kopcenaa-ekstra-iz-indejki-zapecenaa-zelenaa-linia-300g-4056916",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item6",
+    "name": "Тунец Fish House в собственном соку",
+    "category": "fish",
+    "kcal100": 105,
+    "protein100": 23,
+    "url": "https://www.perekrestok.ru/cat/75/p/tunec-fish-house-rublenyj-v-sobstvennom-soku-185g-3906213",
+    "packG": 185,
+    "verified": false
+  },
+  {
+    "id": "item7",
+    "name": "Сардина Доброфлот Иваси натуральная",
+    "category": "fish",
+    "kcal100": 195,
+    "protein100": 22,
+    "url": "https://www.perekrestok.ru/cat/812/p/sardina-dobroflot-ivasi-tihookeanskaa-naturalnaa-245g-3613299",
+    "packG": 245,
+    "verified": false
+  },
+  {
+    "id": "item8",
+    "name": "Креветки Маркет очищенные отварные в рассоле",
+    "category": "fish",
+    "kcal100": 55,
+    "protein100": 10.2,
+    "url": "https://www.perekrestok.ru/cat/179/p/krevetki-belonogie-ocisennye-solenye-v-rassole-market-180g-4280848",
+    "packG": 180,
+    "verified": false
+  },
+  {
+    "id": "item9",
+    "name": "Сельдь Балтийский Берег Mare в маринаде",
+    "category": "fish",
+    "kcal100": 190,
+    "protein100": 15,
+    "url": "https://www.perekrestok.ru/cat/812/p/seld-atlanticeskaa-baltijskij-bereg-mare-file-kusocki-slabosolenye-v-marinade-po-svedski-145g-4131015",
+    "packG": 145,
+    "verified": false
+  },
+  {
+    "id": "item10",
+    "name": "Скумбрия Доброфлот натуральная в масле",
+    "category": "fish",
+    "kcal100": 245,
+    "protein100": 18,
+    "url": "https://www.perekrestok.ru/brands/dobroflot--4845",
+    "packG": 245,
+    "verified": false
+  },
+  {
+    "id": "item11",
+    "name": "Творог Зелёная Линия обезжиренный",
+    "category": "dairy",
+    "kcal100": 96,
+    "protein100": 18,
+    "url": "https://www.perekrestok.ru/cat/373/p/tvorog-obezzirennyj-zelenaa-linia-250g-4385964",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item12",
+    "name": "Скир Isey натуральный",
+    "category": "dairy",
+    "kcal100": 65,
+    "protein100": 11,
+    "url": "https://www.perekrestok.ru/product/skir-islandskiy-isey-skyr-naturalnyy-1-5-150g--3681650",
+    "packG": 150,
+    "verified": false
+  },
+  {
+    "id": "item13",
+    "name": "Огурцы свежие",
+    "category": "veg",
+    "kcal100": 15,
+    "protein100": 0.7,
+    "url": "https://www.perekrestok.ru/catalog/ogurtsy--268C62022",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item14",
+    "name": "Томаты черри",
+    "category": "veg",
+    "kcal100": 20,
+    "protein100": 1,
+    "url": "https://www.perekrestok.ru/catalog/pomidory-cherri--268C62020",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item15",
+    "name": "Редис свежий",
+    "category": "veg",
+    "kcal100": 16,
+    "protein100": 0.7,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item16",
+    "name": "Перец сладкий свежий",
+    "category": "veg",
+    "kcal100": 30,
+    "protein100": 1,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item17",
+    "name": "Морковь свежая мытая",
+    "category": "veg",
+    "kcal100": 41,
+    "protein100": 0.9,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item18",
+    "name": "Сельдерей стеблевой свежий",
+    "category": "veg",
+    "kcal100": 16,
+    "protein100": 0.7,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item19",
+    "name": "Свёкла варёная очищенная",
+    "category": "veg",
+    "kcal100": 44,
+    "protein100": 1.7,
+    "url": "https://www.perekrestok.ru/catalog/svyokla--268C62048",
+    "packG": 500,
+    "verified": false
+  },
+  {
+    "id": "item20",
+    "name": "Капуста цветная с брокколи Select на пару",
+    "category": "veg",
+    "kcal100": 53,
+    "protein100": 2.3,
+    "url": "https://www.perekrestok.ru/product/kapusta-tsvetnaya-s-brokkoli-na-paru-perekryostok--4445663",
+    "packG": 150,
+    "verified": false
+  },
+  {
+    "id": "item21",
+    "name": "Квашеная капуста",
+    "category": "veg",
+    "kcal100": 25,
+    "protein100": 1.5,
+    "url": "https://www.perekrestok.ru/cat/1704/p/kapusta-kvasenaa-sinkovannaa-s-morkovu-i-hrenom-zelenaa-linia-500g-4336624",
+    "packG": 500,
+    "verified": false
+  },
+  {
+    "id": "item22",
+    "name": "Морская капуста",
+    "category": "veg",
+    "kcal100": 47,
+    "protein100": 1,
+    "url": "https://www.perekrestok.ru/product/kapusta-morskaya-dlya-salata-zdorove-250g--3450936",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item23",
+    "name": "Фасоль Global Village красная в собственном соку",
+    "category": "legume",
+    "kcal100": 105,
+    "protein100": 6.5,
+    "url": "https://www.perekrestok.ru/cat/76/p/fasol-global-village-krasnaa-v-sobstvennom-soku-400g-3235374",
+    "packG": 400,
+    "verified": false
+  },
+  {
+    "id": "item24",
+    "name": "Нут Зелёная Линия готовый",
+    "category": "legume",
+    "kcal100": 125,
+    "protein100": 6.5,
+    "url": "https://www.perekrestok.ru/tags/nut",
+    "packG": 350,
+    "verified": false
+  },
+  {
+    "id": "item25",
+    "name": "Гороховое пюре",
+    "category": "legume",
+    "kcal100": 120,
+    "protein100": 9,
+    "url": "https://www.perekrestok.ru/product/pyure-gorokhovoe-perekryostok-select-190g--4480594",
+    "packG": 190,
+    "verified": false
+  },
+  {
+    "id": "item26",
+    "name": "Картофель Leor варёный очищенный",
+    "category": "grain",
+    "kcal100": 70,
+    "protein100": 2,
+    "url": "https://www.perekrestok.ru/product/kartofel-varyonyy-ochishchennyy-500g--59403",
+    "packG": 500,
+    "verified": false
+  },
+  {
+    "id": "item27",
+    "name": "Гречка с овощами готовая",
+    "category": "grain",
+    "kcal100": 150.7,
+    "protein100": 4.1,
+    "url": "https://www.perekrestok.ru/product/grechka-kulinarium-otvarnaya-s-ovoshchami-200g--4314266",
+    "packG": 200,
+    "verified": false
+  },
+  {
+    "id": "item28",
+    "name": "Хлеб Спорт Зелёная Линия",
+    "category": "grain",
+    "kcal100": 190,
+    "protein100": 8,
+    "url": "https://www.perekrestok.ru/cat/1764/p/hleb-sport-celnozernovoj-nareznoj-zelenaa-linia-450g-4424702",
+    "packG": 450,
+    "verified": false
+  },
+  {
+    "id": "item29",
+    "name": "Лаваш армянский тонкий",
+    "category": "grain",
+    "kcal100": 275,
+    "protein100": 8,
+    "url": "https://www.perekrestok.ru/cat/244/p/lavas-armanskij-tonkij-200g-3919476",
+    "packG": 200,
+    "verified": false
+  },
+  {
+    "id": "item30",
+    "name": "Тыквенный суп-пюре",
+    "category": "soup",
+    "kcal100": 33.1,
+    "protein100": 1,
+    "url": "https://www.perekrestok.ru/product/sup-pyure-iz-tykvy-perekryostok-select-275g--4466167",
+    "packG": 275,
+    "verified": false
+  },
+  {
+    "id": "item31",
+    "name": "Тыквенный крем-суп с курицей",
+    "category": "soup",
+    "kcal100": 70,
+    "protein100": 4,
+    "url": "https://www.perekrestok.ru/product/krem-sup-iz-tykvy-s-kurinym-file-zelyonaya-liniya--4480525",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item32",
+    "name": "Чечевичный крем-суп",
+    "category": "soup",
+    "kcal100": 36,
+    "protein100": 1.3,
+    "url": "https://www.perekrestok.ru/cat/6256550/p/krem-sup-iz-cecevicy-morkovi-i-imbira-perekrestok-select-250g-4448238",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item33",
+    "name": "Овощной борщ",
+    "category": "soup",
+    "kcal100": 36,
+    "protein100": 1.5,
+    "url": "https://www.perekrestok.ru/cat/6256550/p/bors-ovosnoj-perekrestok-select-270g-4452460",
+    "packG": 270,
+    "verified": false
+  },
+  {
+    "id": "item34",
+    "name": "Грибной крем-суп",
+    "category": "soup",
+    "kcal100": 73,
+    "protein100": 3,
+    "url": "https://www.perekrestok.ru/cat/31/p/krem-sup-gribnoj-perekrestok-select-300g-4324261",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item35",
+    "name": "Белковый омлет",
+    "category": "breakfast",
+    "kcal100": 90,
+    "protein100": 11.8,
+    "url": "https://www.perekrestok.ru/cat/1619/p/omlet-belkovyj-s-kurinym-file-i-ovosami-perekrestok-select-160g-4395714",
+    "packG": 160,
+    "verified": false
+  },
+  {
+    "id": "item36",
+    "name": "Сырники с вишней",
+    "category": "breakfast",
+    "kcal100": 170,
+    "protein100": 9,
+    "url": "https://www.perekrestok.ru/cat/1651/p/syrnicki-s-visnej-zelenaa-linia-120g-4189744",
+    "packG": 120,
+    "verified": false
+  },
+  {
+    "id": "item37",
+    "name": "Запеканка со смородиной",
+    "category": "breakfast",
+    "kcal100": 177,
+    "protein100": 11.4,
+    "url": "https://www.perekrestok.ru/cat/1651/p/zapekanka-tvoroznaa-s-cernoj-smorodinoj-zelenaa-linia-200g-4273203",
+    "packG": 200,
+    "verified": false
+  },
+  {
+    "id": "item38",
+    "name": "Куриные голубцы",
+    "category": "meal",
+    "kcal100": 110,
+    "protein100": 5.1,
+    "url": "https://www.perekrestok.ru/cat/30/p/golubcy-kurinye-v-tomatnom-souse-so-smetanoj-zelenaa-linia-280g-4343828",
+    "packG": 280,
+    "verified": false
+  },
+  {
+    "id": "item39",
+    "name": "Курица терияки с рисом",
+    "category": "meal",
+    "kcal100": 134,
+    "protein100": 7.9,
+    "url": "https://www.perekrestok.ru/cat/30/p/kurica-teriaki-na-rise-sef-perekrestok-250g-4296820",
+    "packG": 250,
+    "verified": false
+  },
+  {
+    "id": "item40",
+    "name": "Боул с курицей и киноа",
+    "category": "meal",
+    "kcal100": 182.1,
+    "protein100": 7,
+    "url": "https://www.perekrestok.ru/cat/32/p/boul-s-kurinoj-grudkoj-kinoa-i-svezimi-ovosami-perekrestok-select-165g-4385617",
+    "packG": 165,
+    "verified": false
+  },
+  {
+    "id": "item41",
+    "name": "Грецкие орехи Маркет",
+    "category": "nuts",
+    "kcal100": 629,
+    "protein100": 15,
+    "url": "https://www.perekrestok.ru/cat/159/p/adra-greckogo-oreha-susenye-market-134g-4269175",
+    "packG": 134,
+    "verified": false
+  },
+  {
+    "id": "item42",
+    "name": "Молотый лён",
+    "category": "nuts",
+    "kcal100": 535,
+    "protein100": 18,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 200,
+    "verified": false
+  },
+  {
+    "id": "item43",
+    "name": "Яблоко свежее",
+    "category": "fruit",
+    "kcal100": 52,
+    "protein100": 0.3,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item44",
+    "name": "Банан свежий",
+    "category": "fruit",
+    "kcal100": 89,
+    "protein100": 1.1,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 300,
+    "verified": false
+  },
+  {
+    "id": "item45",
+    "name": "Голубика свежая",
+    "category": "fruit",
+    "kcal100": 57,
+    "protein100": 0.7,
+    "url": "https://www.perekrestok.ru/",
+    "packG": 125,
+    "verified": false
+  }
+]
