@@ -7,7 +7,13 @@
     "protein100": 28.5,
     "url": "https://www.perekrestok.ru/cat/1320/p/file-suvlaki-kurinoj-grudki-zapecennoe-ekstra-zelenaa-linia-180g-4285416",
     "packG": 180,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item2",
@@ -17,7 +23,13 @@
     "protein100": 26.4,
     "url": "https://www.perekrestok.ru/cat/1320/p/file-tanduri-kurinoj-grudki-zapecennoe-ekstra-zelenaa-linia-180g-4285417",
     "packG": 180,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item3",
@@ -27,7 +39,13 @@
     "protein100": 22.8,
     "url": "https://www.perekrestok.ru/product/file-kurinoy-grudki-doedu-su-vid-250g--4465966",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item4",
@@ -37,7 +55,13 @@
     "protein100": 26.1,
     "url": "https://www.perekrestok.ru/product/file-kurinoy-grudki-zapovednye-zapechyonnoe-160g--4486039",
     "packG": 160,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item5",
@@ -47,7 +71,13 @@
     "protein100": 18,
     "url": "https://www.perekrestok.ru/cat/133/p/kolbasa-vareno-kopcenaa-ekstra-iz-indejki-zapecenaa-zelenaa-linia-300g-4056916",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item6",
@@ -57,7 +87,13 @@
     "protein100": 23,
     "url": "https://www.perekrestok.ru/cat/75/p/tunec-fish-house-rublenyj-v-sobstvennom-soku-185g-3906213",
     "packG": 185,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item7",
@@ -67,7 +103,13 @@
     "protein100": 22,
     "url": "https://www.perekrestok.ru/cat/812/p/sardina-dobroflot-ivasi-tihookeanskaa-naturalnaa-245g-3613299",
     "packG": 245,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item8",
@@ -77,7 +119,13 @@
     "protein100": 10.2,
     "url": "https://www.perekrestok.ru/cat/179/p/krevetki-belonogie-ocisennye-solenye-v-rassole-market-180g-4280848",
     "packG": 180,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item9",
@@ -87,7 +135,13 @@
     "protein100": 15,
     "url": "https://www.perekrestok.ru/cat/812/p/seld-atlanticeskaa-baltijskij-bereg-mare-file-kusocki-slabosolenye-v-marinade-po-svedski-145g-4131015",
     "packG": 145,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item10",
@@ -97,7 +151,13 @@
     "protein100": 18,
     "url": "https://www.perekrestok.ru/brands/dobroflot--4845",
     "packG": 245,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item11",
@@ -107,7 +167,13 @@
     "protein100": 18,
     "url": "https://www.perekrestok.ru/cat/373/p/tvorog-obezzirennyj-zelenaa-linia-250g-4385964",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item12",
@@ -117,7 +183,13 @@
     "protein100": 11,
     "url": "https://www.perekrestok.ru/product/skir-islandskiy-isey-skyr-naturalnyy-1-5-150g--3681650",
     "packG": 150,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item13",
@@ -127,7 +199,13 @@
     "protein100": 0.7,
     "url": "https://www.perekrestok.ru/catalog/ogurtsy--268C62022",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item14",
@@ -137,7 +215,13 @@
     "protein100": 1,
     "url": "https://www.perekrestok.ru/catalog/pomidory-cherri--268C62020",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item15",
@@ -147,7 +231,13 @@
     "protein100": 0.7,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item16",
@@ -157,7 +247,13 @@
     "protein100": 1,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item17",
@@ -167,7 +263,13 @@
     "protein100": 0.9,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item18",
@@ -177,7 +279,13 @@
     "protein100": 0.7,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item19",
@@ -187,7 +295,13 @@
     "protein100": 1.7,
     "url": "https://www.perekrestok.ru/catalog/svyokla--268C62048",
     "packG": 500,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item20",
@@ -197,7 +311,13 @@
     "protein100": 2.3,
     "url": "https://www.perekrestok.ru/product/kapusta-tsvetnaya-s-brokkoli-na-paru-perekryostok--4445663",
     "packG": 150,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item21",
@@ -207,7 +327,13 @@
     "protein100": 1.5,
     "url": "https://www.perekrestok.ru/cat/1704/p/kapusta-kvasenaa-sinkovannaa-s-morkovu-i-hrenom-zelenaa-linia-500g-4336624",
     "packG": 500,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item22",
@@ -217,7 +343,13 @@
     "protein100": 1,
     "url": "https://www.perekrestok.ru/product/kapusta-morskaya-dlya-salata-zdorove-250g--3450936",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item23",
@@ -227,7 +359,13 @@
     "protein100": 6.5,
     "url": "https://www.perekrestok.ru/cat/76/p/fasol-global-village-krasnaa-v-sobstvennom-soku-400g-3235374",
     "packG": 400,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item24",
@@ -237,7 +375,13 @@
     "protein100": 6.5,
     "url": "https://www.perekrestok.ru/tags/nut",
     "packG": 350,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item25",
@@ -247,7 +391,13 @@
     "protein100": 9,
     "url": "https://www.perekrestok.ru/product/pyure-gorokhovoe-perekryostok-select-190g--4480594",
     "packG": 190,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item26",
@@ -257,7 +407,13 @@
     "protein100": 2,
     "url": "https://www.perekrestok.ru/product/kartofel-varyonyy-ochishchennyy-500g--59403",
     "packG": 500,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item27",
@@ -267,7 +423,13 @@
     "protein100": 4.1,
     "url": "https://www.perekrestok.ru/product/grechka-kulinarium-otvarnaya-s-ovoshchami-200g--4314266",
     "packG": 200,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item28",
@@ -277,7 +439,13 @@
     "protein100": 8,
     "url": "https://www.perekrestok.ru/cat/1764/p/hleb-sport-celnozernovoj-nareznoj-zelenaa-linia-450g-4424702",
     "packG": 450,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item29",
@@ -287,7 +455,13 @@
     "protein100": 8,
     "url": "https://www.perekrestok.ru/cat/244/p/lavas-armanskij-tonkij-200g-3919476",
     "packG": 200,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item30",
@@ -297,7 +471,13 @@
     "protein100": 1,
     "url": "https://www.perekrestok.ru/product/sup-pyure-iz-tykvy-perekryostok-select-275g--4466167",
     "packG": 275,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item31",
@@ -307,7 +487,13 @@
     "protein100": 4,
     "url": "https://www.perekrestok.ru/product/krem-sup-iz-tykvy-s-kurinym-file-zelyonaya-liniya--4480525",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item32",
@@ -317,7 +503,13 @@
     "protein100": 1.3,
     "url": "https://www.perekrestok.ru/cat/6256550/p/krem-sup-iz-cecevicy-morkovi-i-imbira-perekrestok-select-250g-4448238",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item33",
@@ -327,7 +519,13 @@
     "protein100": 1.5,
     "url": "https://www.perekrestok.ru/cat/6256550/p/bors-ovosnoj-perekrestok-select-270g-4452460",
     "packG": 270,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item34",
@@ -337,7 +535,13 @@
     "protein100": 3,
     "url": "https://www.perekrestok.ru/cat/31/p/krem-sup-gribnoj-perekrestok-select-300g-4324261",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item35",
@@ -347,7 +551,13 @@
     "protein100": 11.8,
     "url": "https://www.perekrestok.ru/cat/1619/p/omlet-belkovyj-s-kurinym-file-i-ovosami-perekrestok-select-160g-4395714",
     "packG": 160,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item36",
@@ -357,7 +567,13 @@
     "protein100": 9,
     "url": "https://www.perekrestok.ru/cat/1651/p/syrnicki-s-visnej-zelenaa-linia-120g-4189744",
     "packG": 120,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item37",
@@ -367,7 +583,13 @@
     "protein100": 11.4,
     "url": "https://www.perekrestok.ru/cat/1651/p/zapekanka-tvoroznaa-s-cernoj-smorodinoj-zelenaa-linia-200g-4273203",
     "packG": 200,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item38",
@@ -377,7 +599,13 @@
     "protein100": 5.1,
     "url": "https://www.perekrestok.ru/cat/30/p/golubcy-kurinye-v-tomatnom-souse-so-smetanoj-zelenaa-linia-280g-4343828",
     "packG": 280,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item39",
@@ -387,7 +615,13 @@
     "protein100": 7.9,
     "url": "https://www.perekrestok.ru/cat/30/p/kurica-teriaki-na-rise-sef-perekrestok-250g-4296820",
     "packG": 250,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item40",
@@ -397,7 +631,13 @@
     "protein100": 7,
     "url": "https://www.perekrestok.ru/cat/32/p/boul-s-kurinoj-grudkoj-kinoa-i-svezimi-ovosami-perekrestok-select-165g-4385617",
     "packG": 165,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item41",
@@ -407,7 +647,13 @@
     "protein100": 15,
     "url": "https://www.perekrestok.ru/cat/159/p/adra-greckogo-oreha-susenye-market-134g-4269175",
     "packG": 134,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item42",
@@ -417,7 +663,13 @@
     "protein100": 18,
     "url": "https://www.perekrestok.ru/",
     "packG": 200,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item43",
@@ -427,7 +679,13 @@
     "protein100": 0.3,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item44",
@@ -437,7 +695,13 @@
     "protein100": 1.1,
     "url": "https://www.perekrestok.ru/",
     "packG": 300,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
   },
   {
     "id": "item45",
@@ -447,6 +711,28 @@
     "protein100": 0.7,
     "url": "https://www.perekrestok.ru/",
     "packG": 125,
-    "verified": false
+    "verified": false,
+    "fat100": null,
+    "carbs100": null,
+    "edibleG": null,
+    "dataStatus": "estimate",
+    "source": "Оценочные данные прежнего каталога; этикетка не сверена",
+    "verifiedAt": null
+  },
+  {
+    "id": "missing-oatmeal",
+    "name": "Овсяные хлопья Маркет (сухие)",
+    "category": "grain",
+    "kcal100": null,
+    "protein100": null,
+    "fat100": null,
+    "carbs100": null,
+    "packG": null,
+    "url": null,
+    "verified": false,
+    "dataStatus": "missing",
+    "source": "Нет данных",
+    "edibleG": null,
+    "verifiedAt": null
   }
 ]
