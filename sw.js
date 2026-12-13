@@ -1,5 +1,5 @@
-const CACHE='my-ration-v4.1.0';
-const CORE=['./','./index.html','./substitutions.js','./nutrition.js','./products.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='my-ration-v4.2.0';
+const CORE=['./','./index.html','./substitutions.js','./nutrition.js','./stores.js','./products.json','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('my-ration-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;e.respondWith((async()=>{const cache=await caches.open(CACHE);try{const res=await fetch(r);if(res.ok)cache.put(r,res.clone()).catch(()=>{});return res}catch(err){const old=await cache.match(r,{ignoreSearch:r.mode==='navigate'});if(old)return old;if(r.mode==='navigate'){const shell=await cache.match('./index.html');if(shell)return shell}throw err}})())});

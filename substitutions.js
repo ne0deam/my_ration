@@ -5,8 +5,17 @@ const storeKey='my-ration-v4-substitutions';
 let catalog=[],active=null;
 let data;try{data=JSON.parse(localStorage.getItem(storeKey))||{}}catch{data={}}
 data.overrides ||= {};data.rejects ||= {};data.dislikes ||= {};data.reasons ||= {};
+// The v4.2 plan changed ingredient ordering. Never apply old positional overrides to a new ingredient.
+let migratedLegacy=false;
+if(data.menuVersion!=='4.2.0'){
+  const hadOverrides=Object.keys(data.overrides||{}).length>0;
+  if(hadOverrides){try{localStorage.setItem('my-ration-legacy-overrides-before-v42',JSON.stringify(data))}catch(e){console.warn(e)};migratedLegacy=true}
+  data={overrides:{},rejects:{},reasons:{},dislikes:data.dislikes||{},menuVersion:'4.2.0'};
+  try{localStorage.setItem(storeKey,JSON.stringify(data))}catch(e){console.warn(e)}
+}
+
 const saveData=()=>{try{localStorage.setItem(storeKey,JSON.stringify(data))}catch(e){console.warn(e)}};
-window.rationSubstitutions={exportData:()=>JSON.parse(JSON.stringify(data)),importData:(next)=>{if(!next||typeof next!=='object'||!next.overrides||typeof next.overrides!=='object'||Array.isArray(next.overrides))throw Error('Некорректные данные замен');data={overrides:next.overrides,rejects:next.rejects||{},dislikes:next.dislikes||{},reasons:next.reasons||{}};saveData();applyOverrides();render();updateCount();}};
+window.rationSubstitutions={exportData:()=>JSON.parse(JSON.stringify(data)),importData:(next)=>{if(!next||typeof next!=='object'||!next.overrides||typeof next.overrides!=='object'||Array.isArray(next.overrides))throw Error('Некорректные данные замен');if(next.menuVersion!=='4.2.0')throw Error('Это замены из старого меню. Позиции ингредиентов изменились. Старые изменения сохранены в резервной копии и требуют переноса вручную.');data={overrides:next.overrides,rejects:next.rejects||{},dislikes:next.dislikes||{},reasons:next.reasons||{},menuVersion:'4.2.0'};saveData();applyOverrides();render();updateCount();}};
 const base=D.map(day=>day.meals.map(s=>parse(s)));
 const id=(d,m,i)=>`${d}:${m}:${i}`;
 const linkName=p=>p?.name||'';
@@ -36,7 +45,7 @@ overlay.onclick=e=>{if(e.target===overlay)close()};document.addEventListener('ke
 const oldRenderToday=renderToday;
 renderToday=function(){oldRenderToday();document.querySelectorAll('#meals .meal').forEach((el,m)=>{const row=document.createElement('div');row.className='replace-strip';base[state.selected][m].forEach((item,i)=>{const button=document.createElement('button');button.type='button';button.className='replace-chip';button.textContent='↻ '+(data.overrides[id(state.selected,m,i)]?.name||item.name);button.onclick=()=>open(state.selected,m,i);row.appendChild(button)});el.appendChild(row)})};
 // Settings and backup of substitution state.
-const settings=document.getElementById('page-settings'),card=document.createElement('div');card.className='card';card.innerHTML='<div class="title">Замены и предпочтения</div><p class="muted mini">Продукты заменяются в меню и еженедельной корзине. Изменения хранятся на телефоне. Перед сменой телефона сохрани JSON.</p><div class="gap"><button class="btn" id="backupChanges">Скачать замены</button><label class="btn">Импорт замен <input id="restoreChanges" type="file" accept="application/json" style="display:none"></label><button class="btn" id="clearDislikes">Сбросить исключения</button></div><p class="muted mini" id="replaceCounter"></p>';settings.appendChild(card);
+const settings=document.getElementById('page-settings'),card=document.createElement('div');card.className='card';card.innerHTML='<div class="title">Замены и предпочтения</div><p class="muted mini">Продукты заменяются в меню и еженедельной корзине. Изменения хранятся на телефоне. Перед сменой телефона сохрани JSON.</p><div class="gap"><button class="btn" id="backupChanges">Скачать замены</button><label class="btn">Импорт замен <input id="restoreChanges" type="file" accept="application/json" style="display:none"></label><button class="btn" id="clearDislikes">Сбросить исключения</button></div><p class="muted mini" id="replaceCounter"></p>';settings.appendChild(card);if(migratedLegacy){const warn=document.createElement('p');warn.className='notice';warn.textContent='При переходе на новое меню прежние замены сохранены на устройстве под резервным ключом my-ration-legacy-overrides-before-v42, но не применены автоматически, чтобы не менять не те продукты. Проверь меню.';card.appendChild(warn)}
 function updateCount(){card.querySelector('#replaceCounter').textContent=`Изменено ингредиентов: ${Object.keys(data.overrides).length} · Исключено товаров: ${Object.keys(data.dislikes).length}`}
 card.querySelector('#backupChanges').onclick=()=>{const blob=new Blob([JSON.stringify({version:4,replacements:data},null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='ration-replacements.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
 card.querySelector('#restoreChanges').onchange=async e=>{try{const obj=JSON.parse(await e.target.files[0].text());if(obj.version!==4||!obj.replacements||typeof obj.replacements.overrides!=='object')throw Error('Неверный формат');if(!confirm('Перезаписать текущие замены?'))return;data=obj.replacements;data.rejects ||= {};data.dislikes ||= {};data.reasons ||= {};saveData();applyOverrides();render();updateCount()}catch(err){alert('Ошибка импорта: '+err.message)}};
